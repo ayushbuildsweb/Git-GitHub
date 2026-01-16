@@ -1,0 +1,68 @@
+-> Version Control Fundamentals
+  - What is VCS (version control system)?
+    • local VCS
+    • centralized VCS
+    • distributed VCS
+
+  - Problems without version control
+  - Why version control is mandatory for developers?
+
+-> Git Basics
+  - What is Git?
+  - Why Git is used in real-world projects
+  - Git vs other version control tools
+
+-> Repository (Repo) Concept
+  - What is a Repository?
+  - Local repository vs Remote repository
+  - Initializing a repository
+    • git init
+
+  - Understanding .git folder
+
+-> Git Workflow
+  - Git workflow explained visually
+    • Working Directory
+    • Staging Area
+    • Commit History
+
+  - File states:
+    • Untracked
+    • Modified
+    • Staged
+
+  - Core commands:
+   • git status
+   • git add
+   • git commit
+   • git log
+   • git diff
+
+-> Undoing & Reverting Changes
+  - Why undoing safely matters
+  - Reverting back to previous code
+    • git reset: --soft, --mixed, --hard
+
+  - When not to use hard reset
+  - Best practices while fixing mistakes
+
+-> Branching Basics (Solo Level)
+  - What is a branch and why it exists
+  - main branch ka role
+  - Creating a branch
+    • git branch
+
+  - Switching / checkout branch
+    • git checkout
+    • git switch
+
+  - Renaming a branch
+  - Deleting a branch
+  - Basic merging
+  - Merge conflicts
+
+-> Ignoring Files
+  - What is .gitignore file?
+  - Why it is important
+  - Common files/folders to ignore
+  - .gitignore best practices

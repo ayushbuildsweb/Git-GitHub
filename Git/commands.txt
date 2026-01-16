@@ -1,0 +1,110 @@
+-> checking git version
+    • git --version
+
+-> global configuration (One-Time Setup)
+  - set email
+    • git config --global user.email "email@example.com"
+
+  - set username
+    • git config --global user.name "name"
+
+  - set default code editor
+    • git config --global core.editor "code --wait"
+
+  - line ending configuration (Important for Cross Platform projects)
+    • git config --global core.autocrlf "input"
+
+-> view and edit git configuration
+  - open global config file in editor
+    • git config --global -e
+
+  - list all global configurations
+    • git config --global --list
+
+-> creating a repository
+  - initialize a new git repository
+    • git init
+
+  - check repository status (detailed)
+    • git status
+
+  - short status
+    • git status -s
+
+-> staging area
+  - stage specific files
+    • git add <file> <file2>
+
+  - stage all files and folders
+    • git add .
+
+-> commit changes
+  - commit staged files with message
+    • git commit -m "commit message"
+
+  - stage + Commit tracked files together
+    • git commit -am "commit message"
+
+-> view commit history
+  - full commit history
+    • git log
+
+  - one line summary
+    • git log --oneline
+
+  - graph view (branches + commits)
+    • git log --graph --oneline --all
+
+-> diff (Compare Changes)
+  - working directory vs last commit
+    • git diff
+
+  - staged changes vs last commit
+    • git diff --staged
+
+-> undo/revert changes
+  - remove last commit, keep changes staged
+    • git reset --soft HEAD~1
+
+  - remove last commit, keep changes unstaged
+    • git reset --mixed HEAD~1
+
+  - remove last commit and delete changes completely (Dangerous)
+    • git reset --hard HEAD~1
+
+-> branching
+  - create a new branch
+    • git branch branch-name
+
+  - list all branches
+    • git branch
+
+  - switch branch (old way)
+    • git checkout branch-name
+
+  - create + switch branch (old way)
+    • git checkout -b branch-name
+
+  - switch branch (recommended)
+    • git switch branch-name
+
+  - create + switch branch (recommended)
+    • git switch -c branch-name
+
+  - rename current branch
+    • git branch -m new-name
+
+  - rename another branch
+    • git branch -m old-name new-name
+
+  - merge branch into current branch
+    • git merge branch-name
+
+  - delete merged branch (safe)
+    • git branch -d branch-name
+
+  - force delete branch (dangerous)
+    • git branch -D branch-name
+
+-> gitignore
+    • .gitignore (it will ignore all the files and folders written inside it)
