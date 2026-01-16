@@ -1,0 +1,39 @@
+-> check connected remote repositories
+  - shows fetch & push URLs
+    • git remote -v
+
+-> rename current branch to main
+    • git branch -M main (already done config globally)
+
+-> add github remote repository
+    • git remote add origin <remote-repository-link>
+
+-> pushing code to remote repository with adding an upstream
+  - push local main branch to GitHub and set upstream
+    • git push -u origin main
+
+  - after this, future pushes can be done with:
+    • git push
+
+-> pull changes from remote
+  - pull latest changes from GitHub
+    • git pull
+
+  - pull from specific branch
+    • git pull origin main
+
+-> change remote URL
+  - change existing remote URL
+    • git remote set-url origin <new-repo-link>
+
+-> remove remote
+  - remove a remote repository
+    • git remote remove origin
+
+-> clone a github repository
+  - clone an existing github repository
+    • git clone <repository-link>
+
+-> check current branch
+  - show current branch name
+    • git branch --show-current

@@ -1,0 +1,15 @@
+-> GitHub Basics
+  - What is GitHub?
+  - GitHub vs Git
+  - What is a Remote Repository?
+  - Creating a GitHub repository
+  - Connecting local repo to GitHub
+    • git remote
+
+  - Pushing code to GitHub
+    • git push
+
+  - Pulling changes
+    • git pull
+
+  - HTTPS vs SSH (basic understanding)
